@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bui Van Hoang — Backend Developer</title>
+  <meta name="description" content="Backend Developer with 4+ years in PHP (Laravel), Python (FastAPI) and Node.js: LLM code review tooling, data crawling at scale, AWS.">
+  <meta property="og:title" content="Bui Van Hoang — Backend Developer">
+  <meta property="og:description" content="Backend Developer with 4+ years in PHP (Laravel), Python (FastAPI) and Node.js.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#09090b">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top"><span>H</span>oang</a>
+      <ul class="links">
+        <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#education" data-i18n="nav.education">Education</a></li>
+      </ul>
+      <div class="actions">
+        <button class="lang" id="lang-toggle" type="button" aria-label="Switch language">Tiếng Việt</button>
+        <a class="btn btn-primary btn-sm" href="mailto:hoangdev2604@gmail.com" data-i18n="nav.contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <canvas id="field" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Backend Developer · 4+ years</p>
+        <h1 class="name"><span>Bui Van</span><span class="accent">Hoang</span></h1>
+        <p class="lede" data-i18n="hero.lede">Backend Developer with 4+ years in PHP (Laravel), Python (FastAPI) and Node.js: LLM code review tooling, data crawling at scale, AWS.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="assets/BUI-VAN-HOANG-CV.pdf" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+            <span data-i18n="hero.cv">Download CV</span>
+          </a>
+          <a class="btn btn-ghost" href="mailto:hoangdev2604@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            hoangdev2604@gmail.com
+          </a>
+        </div>
+        <ul class="socials">
+          <li><a href="https://github.com/NeilHoang" aria-label="GitHub" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 015 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0012 2z"/></svg>
+          </a></li>
+          <li><a href="mailto:hoangdev2604@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          </a></li>
+          <li><a href="tel:+84862096685" aria-label="Phone">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>
+          </a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap" id="experience">
+      <header class="sec-head"><span class="num">01</span><h2 data-i18n="sec.experience">Experience</h2></header>
+      <div id="experience-list"></div>
+    </section>
+
+    <section class="wrap" id="projects">
+      <header class="sec-head"><span class="num">02</span><h2 data-i18n="sec.projects">Freelance Projects</h2></header>
+      <div id="projects-list" class="grid-2"></div>
+    </section>
+
+    <section class="wrap" id="skills">
+      <header class="sec-head"><span class="num">03</span><h2 data-i18n="sec.skills">Technical Skills</h2></header>
+      <div id="skills-list" class="skills"></div>
+    </section>
+
+    <section class="wrap" id="education">
+      <header class="sec-head"><span class="num">04</span><h2 data-i18n="sec.education">Education</h2></header>
+      <div id="education-list"></div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© <span id="year"></span> Bui Van Hoang · Da Nang, Vietnam</p>
+    <a href="#top" data-i18n="footer.top">Back to top ↑</a>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
