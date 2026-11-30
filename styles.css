@@ -304,3 +304,34 @@ svg .fill { fill: currentColor; stroke: none; }
   .name .accent, .eyebrow::before, .scroll-hint::after { animation: none; }
   .timeline::before, .sec-head::after { transform: none; transition: none; }
 }
+
+/* ================= v3: fixed living-network background + glass content ================= */
+#field { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none; }
+.hero::after { display: none; }
+main, .footer { position: relative; z-index: 1; }
+.hero { background: radial-gradient(60% 50% at 50% 45%, transparent 0%, rgba(9,9,11,.35) 100%); }
+.hero-inner { padding: 8px; }
+
+/* Content sits on frosted glass so the network stays visible but never fights the text */
+.company, #projects .card, #education .card, .skills {
+  background: rgba(13, 13, 18, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 20px;
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: 0 1px 0 rgba(255,255,255,.04) inset, 0 30px 60px -30px rgba(0,0,0,.6);
+}
+.company { padding: 32px 32px 36px; }
+.company + .company { margin-top: 24px; }
+.skills { padding: 8px 28px; }
+.sec-head h2 { text-shadow: 0 2px 20px rgba(9,9,11,.8); }
+
+/* Metrics pop in accent, like a dashboard readout */
+.bullets b, .desc b { color: #8fb0ff; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+.chips li { border-radius: 999px; padding: 3px 11px; }
+
+@media (max-width: 560px) {
+  .company { padding: 22px 18px 26px; border-radius: 16px; }
+  .skills { padding: 4px 18px; }
+}
