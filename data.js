@@ -36,7 +36,7 @@ window.SITE = {
             en: "AI code review bot for Bitbucket and GitLab, live since Jan 2026: reviews each PR against its Jira ticket and posts inline findings.",
             vi: "Bot review code bằng AI cho Bitbucket và GitLab, chạy production từ 01/2026: review từng PR dựa trên ticket Jira tương ứng và để lại nhận xét ngay trên code."
           },
-          stack: ["Node.js", "Python", "LLM APIs", "Bitbucket API"],
+          stack: ["Node.js", "Python", "Claude Agent SDK", "Cursor SDK", "LLM APIs", "Bitbucket API"],
           bullets: [
             {
               en: "Team result: the system has caught <b>14,358</b> real bugs before merge, <b>993</b> of them security issues, across <b>18,243</b> PRs from <b>400+</b> developers.",
@@ -228,11 +228,11 @@ window.SITE = {
   ],
 
   skills: [
-    { group: "AI / LLM", items: ["LLM API integration", "Multi-model orchestration", "Prompt-driven code review", "Multi-provider LLM setups"] },
+    { group: "AI / LLM", items: ["Claude Agent SDK", "Cursor SDK", "LLM API integration", "Multi-model orchestration", "Prompt-driven code review", "Multi-provider LLM setups"] },
     { group: { en: "Languages", vi: "Ngôn ngữ" }, items: ["PHP", "Python", "JavaScript", "TypeScript"] },
     { group: "Frameworks", items: ["Laravel", "CakePHP", "FastAPI", "Scrapy", "BeautifulSoup", "Node.js", "React.js", "Vue.js", "Tailwind CSS"] },
     { group: { en: "Data", vi: "Dữ liệu" }, items: ["PostgreSQL", "MySQL", "MongoDB", "Redis"] },
-    { group: { en: "Infrastructure", vi: "Hạ tầng" }, items: ["AWS EC2", "Lambda", "S3", "CloudFront", "SES", "CloudWatch", "Docker", "Bitbucket Pipelines", "Sentry"] },
+    { group: { en: "Infrastructure", vi: "Hạ tầng" }, items: ["Docker & Compose", "AWS EC2", "S3", "IAM", "RDS", "ECS", "Lambda", "CloudFront", "SES", "SQS", "CloudWatch", "RabbitMQ", "GitLab CI/CD", "GitHub Actions", "Jenkins", "Bamboo", "Bitbucket Pipelines", "Prometheus", "Grafana", "Sentry"] },
     { group: { en: "Practice", vi: "Thực hành" }, items: ["RESTful API design", "OAuth2.0 / JWT", "RBAC", "Swagger / OpenAPI", "WebSockets", "Queues & async jobs", "FFmpeg", "Git", "Jira", "Agile / Scrum"] }
   ],
 
