@@ -9,8 +9,8 @@ window.SITE = {
     "nav.contact": { en: "Contact", vi: "Liên hệ" },
     "hero.eyebrow": { en: "Backend Developer · 4+ years", vi: "Backend Developer · 4+ năm" },
     "hero.lede": {
-      en: "Backend Developer with 4+ years in PHP (Laravel), Python (FastAPI) and Node.js: LLM code review tooling, data crawling at scale, AWS.",
-      vi: "Backend Developer với hơn 4 năm làm PHP (Laravel), Python (FastAPI) và Node.js: công cụ review code bằng LLM, crawl dữ liệu quy mô lớn, AWS."
+      en: "Backend Developer with 4+ years in PHP (Laravel), Python (FastAPI) and Node.js: AI code review in production, data crawling at scale, AWS.",
+      vi: "Backend Developer với hơn 4 năm làm PHP (Laravel), Python (FastAPI) và Node.js: hệ thống review code bằng AI chạy production, crawl dữ liệu quy mô lớn, AWS."
     },
     "hero.cv": { en: "Download CV", vi: "Tải CV" },
     "sec.experience": { en: "Experience", vi: "Kinh nghiệm" },
@@ -29,17 +29,22 @@ window.SITE = {
       period: "Jan 2026 – @now",
       projects: [
         {
-          name: "AI-Powered Pull Request Review Tool",
+          name: "AI Code Review System (part of SDLC Kit)",
+          meta: { en: "Backend developer, team of 4–6", vi: "Backend developer, team 4–6 người" },
           period: "Jan 2026 – @now",
           desc: {
-            en: "LLM code review bot for Bitbucket: triggered by a developer comment or tag, it reviews the pull request and posts feedback inline.",
-            vi: "Bot review code bằng LLM cho Bitbucket: được kích hoạt bởi comment hoặc tag của developer, tự review pull request và để lại nhận xét ngay trên code."
+            en: "AI code review bot for Bitbucket and GitLab, live since Jan 2026: reviews each PR against its Jira ticket and posts inline findings.",
+            vi: "Bot review code bằng AI cho Bitbucket và GitLab, chạy production từ 01/2026: review từng PR dựa trên ticket Jira tương ứng và để lại nhận xét ngay trên code."
           },
           stack: ["Node.js", "Python", "LLM APIs", "Bitbucket API"],
           bullets: [
             {
-              en: "Built the review pipeline end to end: parse code diffs, orchestrate LLM calls concurrently, and post structured, actionable comments directly on the Bitbucket pull request.",
-              vi: "Xây dựng pipeline review từ đầu đến cuối: phân tích diff, điều phối các lệnh gọi LLM song song và đăng nhận xét có cấu trúc, áp dụng được ngay trên pull request Bitbucket."
+              en: "Team result: the system has caught <b>14,358</b> real bugs before merge, <b>993</b> of them security issues, across <b>18,243</b> PRs from <b>400+</b> developers.",
+              vi: "Kết quả của team: hệ thống đã phát hiện <b>14.358</b> lỗi thật trước khi merge, trong đó <b>993</b> lỗi bảo mật, trên <b>18.243</b> PR từ <b>400+</b> developer."
+            },
+            {
+              en: "Developed the review pipeline: parse code diffs, orchestrate LLM calls concurrently, and post structured, actionable comments directly on the Bitbucket pull request.",
+              vi: "Phát triển pipeline review: phân tích diff, điều phối các lệnh gọi LLM song song và đăng nhận xét có cấu trúc, áp dụng được ngay trên pull request Bitbucket."
             },
             {
               en: "Built a configurable admin panel supporting <b>multiple LLM providers</b>, with model and provider set per project.",
