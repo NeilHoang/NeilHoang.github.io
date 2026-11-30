@@ -7,10 +7,10 @@ window.SITE = {
     "nav.skills": { en: "Skills", vi: "Kỹ năng" },
     "nav.education": { en: "Education", vi: "Học vấn" },
     "nav.contact": { en: "Contact", vi: "Liên hệ" },
-    "hero.eyebrow": { en: "Backend Developer · 4+ years", vi: "Backend Developer · 4+ năm" },
+    "hero.eyebrow": { en: "Full-Stack Developer · 4+ years", vi: "Full-Stack Developer · 4+ năm" },
     "hero.lede": {
-      en: "Backend Developer with 4+ years in PHP (Laravel), Python (FastAPI) and Node.js: AI code review in production, data crawling at scale, AWS.",
-      vi: "Backend Developer với hơn 4 năm làm PHP (Laravel), Python (FastAPI) và Node.js: hệ thống review code bằng AI chạy production, crawl dữ liệu quy mô lớn, AWS."
+      en: "Full-Stack Developer with 4+ years: Laravel, FastAPI and Node.js on the backend, React and Vue.js on the frontend. AI code review in production, data crawling at scale, AWS.",
+      vi: "Full-Stack Developer với hơn 4 năm kinh nghiệm: backend Laravel, FastAPI, Node.js và frontend React, Vue.js. Hệ thống review code bằng AI chạy production, crawl dữ liệu quy mô lớn, AWS."
     },
     "hero.cv": { en: "Download CV", vi: "Tải CV" },
     "sec.experience": { en: "Experience", vi: "Kinh nghiệm" },
@@ -25,12 +25,12 @@ window.SITE = {
   experience: [
     {
       company: "Kaopiz Software",
-      role: { en: "Backend Developer – AI Integration", vi: "Backend Developer – Tích hợp AI" },
+      role: { en: "Full-Stack Developer – AI Integration", vi: "Full-Stack Developer – Tích hợp AI" },
       period: "Jan 2026 – @now",
       projects: [
         {
           name: "AI Code Review System (part of SDLC Kit)",
-          meta: { en: "Backend developer, team of 4–6", vi: "Backend developer, team 4–6 người" },
+          meta: { en: "Full-stack developer, team of 4–6", vi: "Full-stack developer, team 4–6 người" },
           period: "Jan 2026 – @now",
           desc: {
             en: "AI code review bot for Bitbucket and GitLab, live since Jan 2026: reviews each PR against its Jira ticket and posts inline findings.",
@@ -47,8 +47,8 @@ window.SITE = {
               vi: "Phát triển pipeline review: phân tích diff, điều phối các lệnh gọi LLM song song và đăng nhận xét có cấu trúc, áp dụng được ngay trên pull request Bitbucket."
             },
             {
-              en: "Built a configurable admin panel supporting <b>multiple LLM providers</b>, with model and provider set per project.",
-              vi: "Xây dựng trang quản trị hỗ trợ <b>nhiều nhà cung cấp LLM</b>, cấu hình model và provider riêng cho từng dự án."
+              en: "Built a configurable admin panel (UI and API) supporting <b>multiple LLM providers</b>, with model and provider set per project.",
+              vi: "Xây dựng trang quản trị (giao diện và API) hỗ trợ <b>nhiều nhà cung cấp LLM</b>, cấu hình model và provider riêng cho từng dự án."
             },
             {
               en: "Wired review triggers into the developer workflow: a comment or tag on the pull request starts a review automatically.",
@@ -113,7 +113,7 @@ window.SITE = {
     },
     {
       company: "NAL Solution · Da Nang",
-      role: "Full-Stack / Backend Engineer",
+      role: "Full-Stack Engineer",
       period: "Feb 2022 – Mar 2025",
       projects: [
         {
@@ -174,7 +174,7 @@ window.SITE = {
         },
         {
           name: { en: "CRM System", vi: "Hệ thống CRM" },
-          meta: "PHP Engineer",
+          meta: "Full-Stack Engineer",
           period: "Feb 2022 – Mar 2023",
           desc: {
             en: "Customer relationship management web application with automated email campaigns.",
