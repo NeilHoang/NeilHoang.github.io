@@ -7,10 +7,10 @@ window.SITE = {
     "nav.skills": { en: "Skills", vi: "Kỹ năng" },
     "nav.education": { en: "Education", vi: "Học vấn" },
     "nav.contact": { en: "Contact", vi: "Liên hệ" },
-    "hero.eyebrow": { en: "Full-Stack Developer · 4+ years", vi: "Full-Stack Developer · 4+ năm" },
+    "hero.eyebrow": { en: "Full-Stack Developer · AI/LLM Integration · 4+ years", vi: "Full-Stack Developer · Tích hợp AI/LLM · 4+ năm" },
     "hero.lede": {
-      en: "Full-Stack Developer with 4+ years: Laravel, FastAPI and Node.js on the backend, React and Vue.js on the frontend. AI code review in production, data crawling at scale, AWS.",
-      vi: "Full-Stack Developer với hơn 4 năm kinh nghiệm: backend Laravel, FastAPI, Node.js và frontend React, Vue.js. Hệ thống review code bằng AI chạy production, crawl dữ liệu quy mô lớn, AWS."
+      en: "Full-Stack Developer with 4+ years: AI/LLM integration in production, Laravel, FastAPI and Node.js on the backend, React and Vue.js on the frontend. Based in Da Nang — ready to relocate to Ho Chi Minh City.",
+      vi: "Full-Stack Developer với hơn 4 năm kinh nghiệm: tích hợp AI/LLM trong môi trường production, backend Laravel, FastAPI, Node.js và frontend React, Vue.js. Đang ở Đà Nẵng — sẵn sàng chuyển vào TP.HCM làm việc."
     },
     "hero.cv": { en: "Download CV", vi: "Tải CV" },
     "sec.experience": { en: "Experience", vi: "Kinh nghiệm" },
@@ -18,6 +18,7 @@ window.SITE = {
     "sec.skills": { en: "Technical Skills", vi: "Kỹ năng kỹ thuật" },
     "sec.education": { en: "Education", vi: "Học vấn" },
     "footer.top": { en: "Back to top ↑", vi: "Lên đầu trang ↑" },
+    "footer.loc": { en: "Da Nang → Ho Chi Minh City", vi: "Đà Nẵng → TP.HCM" },
     "lang.switch": { en: "Tiếng Việt", vi: "English" },
     "now": { en: "Now", vi: "Nay" }
   },
